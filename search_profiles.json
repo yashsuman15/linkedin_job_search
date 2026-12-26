@@ -11,7 +11,7 @@
       "max_pages": 2,
       "enabled": true,
       "created_at": "2026-04-29T00:00:00+00:00",
-      "last_run": "2026-12-26T09:16:04.890645",
+      "last_run": "2026-12-26T17:09:05.475567",
       "total_jobs_found": 20,
       "max_experience_years": 2
     },
@@ -26,8 +26,8 @@
       "max_pages": 2,
       "enabled": true,
       "created_at": "2026-04-29T00:00:00+00:00",
-      "last_run": "2026-12-26T09:16:04.996620",
-      "total_jobs_found": 0,
+      "last_run": "2026-12-26T17:09:35.983526",
+      "total_jobs_found": 10,
       "max_experience_years": 2
     },
     {
@@ -41,8 +41,8 @@
       "max_pages": 2,
       "enabled": true,
       "created_at": "2026-04-29T00:00:00+00:00",
-      "last_run": "2026-12-26T09:17:09.581156",
-      "total_jobs_found": 20,
+      "last_run": "2026-12-26T17:10:05.941487",
+      "total_jobs_found": 10,
       "max_experience_years": 2
     },
     {
@@ -56,8 +56,8 @@
       "max_pages": 2,
       "enabled": true,
       "created_at": "2026-04-29T00:00:00+00:00",
-      "last_run": "2026-12-26T09:18:13.389600",
-      "total_jobs_found": 20,
+      "last_run": "2026-12-26T17:10:06.030870",
+      "total_jobs_found": 0,
       "max_experience_years": 2
     },
     {
@@ -71,7 +71,7 @@
       "max_pages": 2,
       "enabled": true,
       "created_at": "2026-04-29T00:00:00+00:00",
-      "last_run": "2026-12-26T09:19:12.947456",
+      "last_run": "2026-12-26T17:11:03.290898",
       "total_jobs_found": 20,
       "max_experience_years": 2
     },
@@ -86,8 +86,8 @@
       "max_pages": 2,
       "enabled": true,
       "created_at": "2026-04-29T00:00:00+00:00",
-      "last_run": "2026-12-26T09:19:13.044386",
-      "total_jobs_found": 0,
+      "last_run": "2026-12-26T17:12:02.020046",
+      "total_jobs_found": 20,
       "max_experience_years": 2
     },
     {
@@ -101,8 +101,8 @@
       "max_pages": 2,
       "enabled": true,
       "created_at": "2026-04-29T00:00:00+00:00",
-      "last_run": "2026-12-26T09:20:09.428431",
-      "total_jobs_found": 20,
+      "last_run": "2026-12-26T17:12:28.819230",
+      "total_jobs_found": 10,
       "max_experience_years": 2
     },
     {
@@ -116,8 +116,8 @@
       "max_pages": 2,
       "enabled": true,
       "created_at": "2026-04-29T00:00:00+00:00",
-      "last_run": "2026-12-26T09:20:38.944504",
-      "total_jobs_found": 10,
+      "last_run": "2026-12-26T17:12:28.905079",
+      "total_jobs_found": 0,
       "max_experience_years": 2
     }
   ],
